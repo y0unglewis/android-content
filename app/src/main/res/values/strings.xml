@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Viewer</string>
+    <string name="subtitle">Truy cập hình ảnh bằng Content Provider</string>
+    <string name="load_photos">Load Photos</string>
+    <string name="change_access">Chọn thêm hoặc thay đổi ảnh được phép đọc</string>
+    <string name="permission_needed">Nhấn Load Photos và cấp quyền đọc ảnh.</string>
+    <string name="loading_photos">Đang tải ảnh…</string>
+    <string name="photo_count">Tìm thấy %1$d hình ảnh</string>
+    <string name="partial_photo_count">%1$d hình ảnh được cấp quyền truy cập</string>
+    <string name="no_photos">Không tìm thấy ảnh được phép truy cập.</string>
+    <string name="load_error">Không thể đọc thư viện ảnh. Hãy thử lại.</string>
+    <string name="preview_error">Không thể mở ảnh này.</string>
+    <string name="photo">Hình ảnh</string>
+    <string name="photo_preview">Ảnh xem trước</string>
+    <string name="close">Đóng</string>
+</resources>
